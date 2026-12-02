@@ -67,6 +67,6 @@ All priors are independent. The intercept centre uses the observed GPA mean. The
 - 04_Model_Checking.R: Oralbay Sherkhan, sensitivity, predictive checks, residuals and LOO.
 - 05_Report_Extras.R: additional calculations and figures for report reproduction.
 
-The group members' source headers and responsibilities are retained. The additional runner, dependency installer and report-support calculations were prepared with ChatGPT assistance. This archive does not imply that one student independently authored the other members' work.
+The group members' source headers and responsibilities are retained. This archive does not imply that one student independently authored the other members' work.
 
 The model-checking function historically named exact_posterior uses a finite grid over sigma followed by conditional Normal draws. Its LOO calculation uses r_eff = NA and a full-data-informed intercept prior centre. Interpret small model-ranking differences cautiously. Predictive coverage is in-sample. Normal predictions can exceed the 0-4 GPA scale.
